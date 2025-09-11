@@ -1,3 +1,4 @@
+import 'package:e_commerse_app/core/helper_functions/on_generate_round.dart';
 import 'package:e_commerse_app/features/splash/presentation/views/splash_view.dart';
 import 'package:e_commerse_app/generated/l10n.dart';
 import 'package:flutter/material.dart';
@@ -14,7 +15,9 @@ class FruitHub extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: SplashView(),
+      onGenerateRoute: onGenerateRoute,
+      initialRoute: SplashView.routeName,
+      debugShowCheckedModeBanner: false,
     );
   }
 }
